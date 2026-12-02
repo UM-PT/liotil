@@ -26,6 +26,13 @@ async function initHomeLanguages() {
     document.documentElement.lang = code;
     document.documentElement.dir = code === "ar" ? "rtl" : "ltr";
     picker.value = code;
+    const preview = document.querySelector("#automation-workspace");
+    if (preview) {
+      const suffix = code === "en" ? "" : "-" + code;
+      const source = "assets/document-automation-workspace" + suffix + ".html";
+      if (preview.getAttribute("src") !== source) preview.setAttribute("src", source);
+      preview.title = strings.workspaceLook;
+    }
     const demo = document.querySelector("[data-text=demo]");
     const languageName = picker.selectedOptions[0].textContent;
     const subject = encodeURIComponent(strings.demo + " – LioTil Document Automation");
@@ -47,7 +54,8 @@ async function initHomeLanguages() {
       element.textContent = label;
     }
 
-    document.title = "LioTil – " + strings.tagline + " | " + strings.official;
+    document.title = document.querySelector("main h1")?.textContent
+      ?? ("LioTil – " + strings.tagline + " | " + strings.official);
   }
 
   renderLanguage(preferredLanguage());

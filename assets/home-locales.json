@@ -49,7 +49,18 @@
     "contact": "Contact",
     "inEnglish": "in English",
     "inGerman": "in German",
-    "officeName": "Office Assistant"
+    "officeName": "Office Assistant",
+    "automationDetails": "See how it works",
+    "backHome": "Back to LioTil",
+    "stepsTitle": "From source files to a finished document",
+    "stepOne": "Add your files",
+    "stepOneText": "Select your Excel or CSV data and a Word template.",
+    "stepTwo": "Map the fields",
+    "stepTwoText": "Check which source column fills each field in your template.",
+    "stepThree": "Create and download",
+    "stepThreeText": "Generate Word and PDF documents and download them as a ZIP package.",
+    "workspaceLook": "A look at the Workspace",
+    "workspaceCaption": "Read-only preview. In the personal demo, we show the workflow with sample data."
   },
   "de": {
     "language": "Sprache",
@@ -101,7 +112,18 @@
     "contact": "Kontakt",
     "inEnglish": "auf Englisch",
     "inGerman": "auf Deutsch",
-    "officeName": "Büroassistent"
+    "officeName": "Büroassistent",
+    "automationDetails": "Produkt ansehen",
+    "backHome": "Zurück zu LioTil",
+    "stepsTitle": "Von den Quelldateien zum fertigen Dokument",
+    "stepOne": "Dateien auswählen",
+    "stepOneText": "Wählen Sie Ihre Excel- oder CSV-Daten und eine Word-Vorlage aus.",
+    "stepTwo": "Felder zuordnen",
+    "stepTwoText": "Prüfen Sie, welche Spalte welches Feld in Ihrer Vorlage füllt.",
+    "stepThree": "Erstellen und herunterladen",
+    "stepThreeText": "Erstellen Sie Word- und PDF-Dokumente und laden Sie sie als ZIP-Paket herunter.",
+    "workspaceLook": "Ein Blick in den Workspace",
+    "workspaceCaption": "Vorschau ohne Eingabemöglichkeit. In der persönlichen Demo zeigen wir den Ablauf mit Beispieldaten."
   },
   "nl": {
     "language": "Taal",
@@ -153,7 +175,18 @@
     "contact": "Contact",
     "inEnglish": "in het Engels",
     "inGerman": "in het Duits",
-    "officeName": "Kantoorassistent"
+    "officeName": "Kantoorassistent",
+    "automationDetails": "Bekijk hoe het werkt",
+    "backHome": "Terug naar LioTil",
+    "stepsTitle": "Van bronbestanden naar het voltooide document",
+    "stepOne": "Bestanden kiezen",
+    "stepOneText": "Selecteer uw Excel- of CSV-gegevens en een Word-sjabloon.",
+    "stepTwo": "Velden koppelen",
+    "stepTwoText": "Controleer welke kolom elk veld in uw sjabloon invult.",
+    "stepThree": "Maken en downloaden",
+    "stepThreeText": "Maak Word- en PDF-documenten en download ze als ZIP-bestand.",
+    "workspaceLook": "Een blik op de werkruimte",
+    "workspaceCaption": "Alleen-lezenvoorbeeld. In de persoonlijke demo tonen we het proces met voorbeeldgegevens."
   },
   "fr": {
     "language": "Langue",
@@ -205,7 +238,18 @@
     "contact": "Contact",
     "inEnglish": "en anglais",
     "inGerman": "en allemand",
-    "officeName": "Assistant de bureau"
+    "officeName": "Assistant de bureau",
+    "automationDetails": "Voir le fonctionnement",
+    "backHome": "Retour à LioTil",
+    "stepsTitle": "Des fichiers sources au document final",
+    "stepOne": "Choisir les fichiers",
+    "stepOneText": "Sélectionnez vos données Excel ou CSV et un modèle Word.",
+    "stepTwo": "Associer les champs",
+    "stepTwoText": "Vérifiez quelle colonne remplit chaque champ de votre modèle.",
+    "stepThree": "Créer et télécharger",
+    "stepThreeText": "Générez des documents Word et PDF et téléchargez-les dans un fichier ZIP.",
+    "workspaceLook": "Un aperçu de l’espace de travail",
+    "workspaceCaption": "Aperçu en lecture seule. La démonstration personnalisée présente le processus avec des données d’exemple."
   },
   "ja": {
     "language": "言語",
@@ -257,7 +301,18 @@
     "contact": "お問い合わせ",
     "inEnglish": "英語",
     "inGerman": "ドイツ語",
-    "officeName": "オフィスアシスタント"
+    "officeName": "オフィスアシスタント",
+    "automationDetails": "操作の流れを見る",
+    "backHome": "LioTil に戻る",
+    "stepsTitle": "ファイルの読み込みから文書の完成まで",
+    "stepOne": "ファイルを選択",
+    "stepOneText": "Excel または CSV のデータと Word テンプレートを選びます。",
+    "stepTwo": "項目を対応付ける",
+    "stepTwoText": "データの各列がテンプレートのどの項目に入るかを確認します。",
+    "stepThree": "作成してダウンロード",
+    "stepThreeText": "Word・PDF 文書を作成し、ZIP 形式でダウンロードします。",
+    "workspaceLook": "ワークスペースの画面",
+    "workspaceCaption": "閲覧専用のプレビューです。個別デモではサンプルデータを使って操作をご紹介します。"
   },
   "ar": {
     "language": "اللغة",
@@ -309,7 +364,18 @@
     "contact": "اتصل بنا",
     "inEnglish": "بالإنجليزية",
     "inGerman": "بالألمانية",
-    "officeName": "مساعد المكتب"
+    "officeName": "مساعد المكتب",
+    "automationDetails": "تعرّف على طريقة العمل",
+    "backHome": "العودة إلى LioTil",
+    "stepsTitle": "من الملفات المصدرية إلى المستند النهائي",
+    "stepOne": "اختيار الملفات",
+    "stepOneText": "اختر بيانات Excel أو CSV وقالب Word.",
+    "stepTwo": "ربط الحقول",
+    "stepTwoText": "تحقق من عمود البيانات الذي يملأ كل حقل في القالب.",
+    "stepThree": "الإنشاء والتنزيل",
+    "stepThreeText": "أنشئ مستندات Word وPDF ونزّلها في حزمة ZIP.",
+    "workspaceLook": "نظرة على مساحة العمل",
+    "workspaceCaption": "معاينة للقراءة فقط. في العرض الشخصي نوضّح الخطوات باستخدام بيانات نموذجية."
   },
   "es": {
     "language": "Idioma",
@@ -361,7 +427,18 @@
     "contact": "Contacto",
     "inEnglish": "en inglés",
     "inGerman": "en alemán",
-    "officeName": "Asistente de oficina"
+    "officeName": "Asistente de oficina",
+    "automationDetails": "Ver cómo funciona",
+    "backHome": "Volver a LioTil",
+    "stepsTitle": "De los archivos de origen al documento final",
+    "stepOne": "Elegir archivos",
+    "stepOneText": "Seleccione sus datos de Excel o CSV y una plantilla de Word.",
+    "stepTwo": "Asignar campos",
+    "stepTwoText": "Compruebe qué columna rellena cada campo de su plantilla.",
+    "stepThree": "Crear y descargar",
+    "stepThreeText": "Genere documentos Word y PDF y descárguelos como un paquete ZIP.",
+    "workspaceLook": "Un vistazo al espacio de trabajo",
+    "workspaceCaption": "Vista de solo lectura. En la demostración personal mostramos el proceso con datos de ejemplo."
   },
   "ko": {
     "language": "언어",
@@ -413,7 +490,18 @@
     "contact": "문의",
     "inEnglish": "영어",
     "inGerman": "독일어",
-    "officeName": "사무 보조"
+    "officeName": "사무 보조",
+    "automationDetails": "사용 방법 보기",
+    "backHome": "LioTil로 돌아가기",
+    "stepsTitle": "원본 파일에서 완성 문서까지",
+    "stepOne": "파일 선택",
+    "stepOneText": "Excel 또는 CSV 데이터와 Word 템플릿을 선택하세요.",
+    "stepTwo": "필드 연결",
+    "stepTwoText": "원본의 각 열이 템플릿의 어느 필드를 채우는지 확인하세요.",
+    "stepThree": "생성 및 다운로드",
+    "stepThreeText": "Word 및 PDF 문서를 만들고 ZIP 파일로 내려받으세요.",
+    "workspaceLook": "작업 공간 미리 보기",
+    "workspaceCaption": "읽기 전용 미리 보기입니다. 개별 데모에서 예제 데이터로 작업 방법을 보여 드립니다."
   },
   "zh-TW": {
     "language": "語言",
@@ -465,6 +553,17 @@
     "contact": "聯絡我們",
     "inEnglish": "英文",
     "inGerman": "德文",
-    "officeName": "辦公助手"
+    "officeName": "辦公助手",
+    "automationDetails": "了解操作方式",
+    "backHome": "返回 LioTil",
+    "stepsTitle": "從來源檔案到完成文件",
+    "stepOne": "選擇檔案",
+    "stepOneText": "選擇 Excel 或 CSV 資料以及 Word 範本。",
+    "stepTwo": "對應欄位",
+    "stepTwoText": "確認來源資料的每一欄會填入範本的哪個欄位。",
+    "stepThree": "產生與下載",
+    "stepThreeText": "產生 Word 與 PDF 文件，並下載 ZIP 檔案。",
+    "workspaceLook": "工作區畫面",
+    "workspaceCaption": "唯讀預覽。一對一示範將使用範例資料說明操作流程。"
   }
 }
