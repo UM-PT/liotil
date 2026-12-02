@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>LioTil Document Automation</title>
+<link href="document-automation-workspace.css" rel="stylesheet"/>
+</head>
+<body>
+<svg aria-hidden="true" class="icon-library" focusable="false">
+<symbol id="icon-workspace" viewbox="0 0 24 24"><rect height="7" rx=".7" width="7" x="3" y="3"></rect><rect height="7" rx=".7" width="7" x="14" y="3"></rect><rect height="7" rx=".7" width="7" x="3" y="14"></rect><rect height="7" rx=".7" width="7" x="14" y="14"></rect></symbol>
+<symbol id="icon-documents" viewbox="0 0 24 24"><path d="M13.5 3.5H6A1.5 1.5 0 0 0 4.5 5v14A1.5 1.5 0 0 0 6 20.5h12a1.5 1.5 0 0 0 1.5-1.5v-9.5zM13.5 3.5v6h6"></path></symbol>
+<symbol id="icon-templates" viewbox="0 0 24 24"><path d="m2.5 8 9.5-5 9.5 5-9.5 5zM2.5 12l9.5 5 9.5-5m-19 4 9.5 5 9.5-5"></path></symbol>
+<symbol id="icon-jobs" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="m10 8 6 4-6 4z"></path></symbol>
+<symbol id="icon-eye" viewbox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"></path><circle cx="12" cy="12" r="2.5"></circle></symbol>
+<symbol id="icon-help" viewbox="0 0 24 24"><path d="M12 6.5C9.5 4.5 6 4 3 5v14c3-1 6.5-.5 9 1.5 2.5-2 6-2.5 9-1.5V5c-3-1-6.5-.5-9 1.5Zm0 0v14M6 9c1.2-.15 2.3.05 3.4.55M6 13c1.2-.15 2.3.05 3.4.55M18 9c-1.2-.15-2.3.05-3.4.55M18 13c-1.2-.15-2.3.05-3.4.55"></path></symbol>
+<symbol id="icon-settings" viewbox="0 0 24 24"><path d="m10 3-.8 2.4-2 .9-2.4-.7-2 3.4 1.7 1.8v2.4L2.8 15l2 3.4 2.4-.7 2 .9.8 2.4h4l.8-2.4 2-.9 2.4.7 2-3.4-1.7-1.8v-2.4L21.2 9l-2-3.4-2.4.7-2-.9L14 3z"></path><circle cx="12" cy="12" r="3"></circle></symbol>
+<symbol id="icon-new" viewbox="0 0 24 24"><path d="M15 20.5H6A1.5 1.5 0 0 1 4.5 19V5A1.5 1.5 0 0 1 6 3.5h8l5.5 5.5v4M14 3.5V9h5.5m-.5 7v7m-3.5-3.5h7"></path></symbol>
+<symbol id="icon-upload" viewbox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M3 14v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"></path></symbol>
+<symbol id="icon-overview" viewbox="0 0 24 24"><path d="M2 21h20"></path><path d="M4 13h3v7H4zm6-6h3v13h-3zm6-4h3v17h-3z" fill="currentColor" stroke="none"></path></symbol>
+<symbol id="icon-records" viewbox="0 0 24 24"><circle cx="9" cy="7" r="3"></circle><path d="M2.5 20v-2a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v2m1-15a3 3 0 0 1 0 6m1 2a5 5 0 0 1 4 5v2"></path></symbol>
+<symbol id="icon-warning" viewbox="0 0 24 24"><path d="M12 3 2 20h20zM12 9v5m0 3v.1"></path></symbol>
+<symbol id="icon-copy" viewbox="0 0 24 24"><path d="M15 20H5V6m3-3h8l4 4v15H8zM16 3v5h4"></path></symbol>
+<symbol id="icon-mapping" viewbox="0 0 24 24"><path d="m10 8 3-3a4 4 0 1 1 6 6l-3 3m-2 2-3 3a4 4 0 1 1-6-6l3-3m1 5 6-6"></path></symbol>
+<symbol id="icon-play" viewbox="0 0 24 24"><path d="m6 3 15 9-15 9z"></path></symbol>
+<symbol id="icon-monitor" viewbox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="4"></rect><path d="M12 17v4m-4 0h8"></path></symbol>
+<symbol id="icon-language" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18M5 7h14M5 17h14"></path></symbol>
+<symbol id="icon-field" viewbox="0 0 24 24"><path d="M4 6V4h16v2M12 4v16m-4 0h8"></path></symbol>
+<symbol id="icon-arrow" viewbox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"></path></symbol>
+</svg>
+<header class="masthead">
+<div class="brand"><img alt="LioTil" height="288" src="document-automation-logo.png" width="781"/></div>
+<div class="header-content" dir="ltr">
+<strong>Document Automation</strong>
+<label class="language" dir="ltr"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-language"></use></svg><span class="visually-hidden" data-t="language">言語</span><select disabled="" id="language"><option>日本語</option></select></label>
+</div>
+</header>
+<aside class="sidebar" dir="ltr">
+<nav>
+<a aria-current="page"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-workspace"></use></svg><span data-t="nav_workspace">ワークスペース</span></a>
+<span aria-disabled="true" class="nav-disabled nav-documents"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-documents"></use></svg><span data-t="nav_documents">ドキュメント</span></span>
+<button aria-haspopup="dialog" class="nav-planned planned-trigger" disabled="" type="button"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-templates"></use></svg><span data-t="nav_templates">テンプレート</span></button>
+<span aria-disabled="true" class="nav-disabled nav-jobs"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-jobs"></use></svg><span data-t="nav_jobs">ジョブ</span></span>
+<div class="nav-settings"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-settings"></use></svg><span data-t="nav_settings">設定</span></div>
+<button aria-haspopup="dialog" class="nav-help" disabled="" id="open-settings" type="button">
+<svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-help"></use></svg>
+<span data-t="settings_help">ヘルプと操作ガイド</span>
+</button>
+</nav>
+<svg aria-hidden="true" class="rail-art" focusable="false" viewbox="0 0 250 155">
+<path d="M0 40 56 0l194 116v16L105 73 0 104Z" fill="#206977"></path>
+<path d="M0 40 56 0l77 46L0 104Z" fill="#2f8491" opacity=".32"></path>
+<path d="m77 87 28-14 145 59v9Z" fill="#144f5a" opacity=".8"></path>
+<path d="M70 101 250 15" fill="none" stroke="#df8b45" stroke-width="1.7"></path>
+</svg>
+</aside>
+<main dir="ltr">
+<div class="workspace">
+<div class="intro">
+<div class="intro-icon"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-new"></use></svg></div>
+<div><p class="eyebrow" data-t="nav_workspace">ワークスペース</p><h1 data-t="new_job">新しい文書作成ジョブ</h1><p class="description" data-t="job_intro">データと Word テンプレートから個別の文書を作成します。</p></div>
+</div>
+<div class="job-layout">
+<article class="upload excel" data-slot="data">
+<div class="card-heading"><svg aria-hidden="true" class="office-icon" focusable="false" viewbox="0 0 48 48">
+<rect fill="#056741" height="42" rx="3" width="31" x="14" y="3"></rect>
+<path d="M17 3h25a3 3 0 0 1 3 3v8H14V6a3 3 0 0 1 3-3Z" fill="#28ae71"></path>
+<path d="M14 14h31v11H14z" fill="#118653"></path>
+<path d="M14 25h31v10H14z" fill="white" opacity=".10"></path>
+<path d="M31 3h11a3 3 0 0 1 3 3v36a3 3 0 0 1-3 3H31z" fill="white" opacity=".08"></path>
+<rect fill="#007044" height="25" rx="3" width="24" x="3" y="12"></rect>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m9 17 10 14m0-14L9 31"></path></g>
+</svg><div><h2 data-t="source_card">元データ</h2><p dir="ltr">Excel / CSV</p></div></div>
+<label class="drop">
+<svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-upload"></use></svg>
+<strong data-t="drop_or_browse" id="data-browse">ここにファイルをドロップするかクリックしてアップロード</strong>
+<span><bdi>.xlsx, .csv</bdi> <bdi>(<span data-t="maximum">最大</span> 20 MB)</bdi></span>
+</label>
+<div class="file-line">
+<svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-documents"></use></svg><span class="file-empty">—</span>
+<p class="file-name" hidden=""><bdi></bdi><span></span></p>
+</div>
+</article>
+<article class="upload word" data-slot="template">
+<div class="card-heading"><svg aria-hidden="true" class="office-icon" focusable="false" viewbox="0 0 48 48">
+<rect fill="#075ca8" height="42" rx="3" width="31" x="14" y="3"></rect>
+<path d="M17 3h25a3 3 0 0 1 3 3v8H14V6a3 3 0 0 1 3-3Z" fill="#15a0e3"></path>
+<path d="M14 14h31v11H14z" fill="#007ccd"></path>
+<path d="M14 25h31v10H14z" fill="white" opacity=".10"></path>
+<path d="M31 3h11a3 3 0 0 1 3 3v36a3 3 0 0 1-3 3H31z" fill="white" opacity=".08"></path>
+<rect fill="#065cae" height="25" rx="3" width="24" x="3" y="12"></rect>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path d="m7 17 3.5 14 3.5-10 3.5 10 3.5-14"></path></g>
+</svg><div><h2 data-t="template_card">文書テンプレート</h2><p dir="ltr">Word / DOCX</p></div></div>
+<label class="drop">
+<svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-upload"></use></svg>
+<strong data-t="drop_or_browse" id="template-browse">ここにファイルをドロップするかクリックしてアップロード</strong>
+<span><bdi>.docx</bdi> <bdi>(<span data-t="maximum">最大</span> 20 MB)</bdi></span>
+</label>
+<div class="file-line">
+<svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-documents"></use></svg><span class="file-empty">—</span>
+<p class="file-name" hidden=""><bdi></bdi><span></span></p>
+</div>
+</article>
+<section aria-labelledby="overview-title" class="overview">
+<div class="overview-heading"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-overview"></use></svg><h2 data-t="job_overview" id="overview-title">ジョブの概要</h2></div>
+<dl class="overview-metrics">
+<div><dt><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-records"></use></svg><span data-t="records">データ件数</span></dt><dd><span class="value-dash">—</span><span class="analysis-value" id="record-count"></span></dd></div>
+<div><dt><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-templates"></use></svg><span data-t="fields">テンプレート項目</span></dt><dd><span class="value-dash">—</span><span class="analysis-value" id="field-count"></span></dd></div>
+<div><dt><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-warning"></use></svg><span data-t="errors">エラー</span></dt><dd><span class="value-dash">—</span><span class="result-value" id="error-count"></span></dd></div>
+<div><dt><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-copy"></use></svg><span data-t="generated_count">作成済み文書</span></dt><dd><span class="value-dash">—</span><span class="result-value" id="successful-count"></span></dd></div>
+</dl>
+</section>
+</div>
+<section aria-labelledby="mapping-title" class="mapping-section" id="analysis">
+<div class="mapping-heading">
+<h2 id="mapping-title"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-mapping"></use></svg><span data-t="mapping_title">項目の割り当て</span></h2>
+<div class="planned-controls"><p data-t="mapping_intro">元データの列をテンプレートのフィールドに割り当てます。</p><button aria-haspopup="dialog" class="planned-action planned-trigger" disabled="" type="button"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-mapping"></use></svg><span data-t="planned_mappings">フィールドの対応関係の保存</span><small data-t="settings_planned">今後の予定</small></button></div>
+</div>
+<div class="mapping-table">
+<table>
+<thead><tr><th data-t="placeholder" scope="col">Word プレースホルダー</th><th scope="col"><span data-t="source_column">データ列</span> <bdi>(Excel / CSV)</bdi></th></tr></thead>
+<tbody id="mapping"></tbody>
+<tbody class="mapping-empty">
+<tr><td>—</td><td><select aria-labelledby="mapping-title" disabled=""><option>—</option></select></td></tr>
+</tbody>
+</table>
+</div>
+<div class="actions">
+<div class="processing">
+<p aria-live="polite" id="status" role="status">データファイルとWordテンプレートを選択してください。</p>
+<p data-t="map_all" id="mapping-hint">すべての項目を割り当ててください。</p>
+<div class="repair-summary"><span data-t="repairs">表の修復件数</span> <bdi id="repair-count"></bdi></div>
+<ul hidden="" id="warnings"></ul>
+</div>
+<div class="planned-controls">
+<button aria-haspopup="dialog" class="planned-action planned-trigger" disabled="" type="button"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-eye"></use></svg><span data-t="planned_preview">文書のプレビュー</span><small data-t="settings_planned">今後の予定</small></button>
+<button class="generate" disabled="" id="generate"><svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-play"></use></svg><span data-t="generate">文書を生成</span></button>
+</div>
+</div>
+</section>
+<section aria-labelledby="result-title" class="result" hidden="" id="result">
+<h2 data-t="result_title" id="result-title">結果</h2>
+<span hidden="" id="result-count"></span>
+<button data-t="download" disabled="" id="download">ZIP 文書パッケージをダウンロード</button>
+</section>
+</div>
+</main>
+<footer class="workspace-footer">
+<div class="footer-group footer-versions">
+<svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><use href="#icon-monitor"></use></svg>
+<span><span data-t="nav_workspace">ワークスペース</span> <bdi>V0.03</bdi></span>
+<span aria-hidden="true">·</span>
+<bdi>LioTil Engine V0.08</bdi>
+</div>
+<div class="footer-group footer-notes">
+<bdi>© 2026 LioTil</bdi>
+<span aria-hidden="true">·</span>
+<span data-t="local">ローカル処理・クラウド不要</span>
+<span aria-hidden="true">·</span>
+<span><span data-t="maximum">最大</span> 250 <span data-t="record_unit">件</span></span>
+</div>
+</footer>
+</body>
+</html>
