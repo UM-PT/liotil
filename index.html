@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 
 <head>
 <meta charset="UTF-8">
@@ -676,6 +676,27 @@ body{
 .gcc-compliance-card .eink-card-link-primary:visited{background:#155a4e;border-color:#155a4e;color:#fff;}
 .gcc-compliance-card .eink-card-link-primary:hover{background:#0d433a;border-color:#0d433a;}
 
+/* LioTil Document Automation */
+.automation-card{
+  min-height:max-content;
+  cursor:default;
+  margin-bottom:14px;
+  background:linear-gradient(135deg,#fbf8fc,#f4eaf3);
+  border-color:#decbdf;
+}
+.automation-card::before{background:linear-gradient(90deg,#713768,#b280a5);}
+.automation-card:hover{border-color:#cab0cd;box-shadow:0 12px 30px #5920531a;}
+.automation-card .eink-card-eyebrow{
+  color:#69365f;background:#f5eaf3;border:1px solid #dbbed5;
+  border-radius:999px;padding:5px 9px;margin-bottom:10px;
+}
+.automation-card h2{color:#512449;}
+.automation-card .eink-card-meta-title{color:#69365f;}
+.automation-card .eink-device{color:#593750;background:#fffbfe;border-color:#e6d3e2;}
+.automation-card .eink-card-link-primary,
+.automation-card .eink-card-link-primary:visited{background:#77396b;border-color:#77396b;color:#fff;}
+.automation-card .eink-card-link-primary:hover{background:#5e2955;border-color:#5e2955;}
+
 /* Document Desk Agent: isolated project styling. */
 .document-desk-card{min-height:260px;background:linear-gradient(135deg,#fbfefd,#eef7f5);border-color:#cfe2df;}
 .document-desk-card::before{background:linear-gradient(90deg,#286c68,#84b2aa);}
@@ -686,192 +707,155 @@ body{
 .document-desk-card .eink-card-meta-title{color:#397a74;}
 .document-desk-card .eink-device{color:#315f5a;border-color:#cfe2df;white-space:normal;line-height:1.4;}
 @media(max-width:700px){.document-desk-card{min-height:0;}.document-desk-card .eink-card-meta{border-top-color:#cfe2df;}}
+
+.site-language { position: absolute; z-index: 3; inset-block-start: 1rem; inset-inline-end: 1rem; display: flex; align-items: center; gap: .45rem; color: #51555a; font-size: .9rem; }
+.site-language[hidden] { display: none; }
+.site-language select { font: inherit; color: inherit; padding: .45rem .55rem; background: #fff; border: 1px solid #c9cdd5; border-radius: .45rem; }
+.project-name { text-align: start; direction: inherit; }
+[dir="rtl"] .eink-card-copy, [dir="rtl"] .eink-card-meta { text-align: start; }
+.featured-project-btn[href] { display: inline-block; text-decoration: none; }
 </style>
 
 </head>
 
 <body>
-  <div class="page">
-    <div class="hero">
-      <img src="logo3.png" class="logo" alt="LioTil Logo">
-      <div class="tagline">
-        Innovation · AI · Technology<br>
-        Official Website
-      </div>
-    </div>
+<div class="page">
+<label class="site-language" hidden=""><span data-text="language">Language</span><select id="site-language"><option lang="en" value="en">English</option><option lang="de" value="de">Deutsch</option><option lang="nl" value="nl">Nederlands</option><option lang="fr" value="fr">Français</option><option lang="ja" value="ja">日本語</option><option lang="ar" value="ar">العربية</option><option lang="es" value="es">Español</option><option lang="ko" value="ko">한국어</option><option lang="zh-TW" value="zh-TW">繁體中文</option></select></label><div class="hero">
+<img alt="LioTil Logo" class="logo" src="logo3.png"/>
+<div class="tagline"><span data-text="tagline">Innovation · AI · Technology</span><br/><span data-text="official">Official Website</span></div>
+</div>
+<section class="featured-project">
+<article class="featured-project-card eink-collection-card automation-card">
+<div class="eink-card-layout">
+<div class="eink-card-copy">
+<div class="eink-card-eyebrow" data-text="productPreview">New · Product Preview</div>
+<div class="project-name" dir="ltr"><h2>LioTil Document Automation</h2></div>
+<p class="eink-card-description" data-text="automationTitle">Create personalized Word and PDF documents from your data.</p>
+<p class="eink-card-description-en" data-text="automationText">Upload an Excel or CSV file and a Word template, map the fields, and download a ZIP package. Processing runs locally.</p>
+<div class="eink-card-actions">
+<a class="eink-card-link eink-card-link-primary" data-text="demo" href="mailto:info@liotil.com?subject=Demo%20anfragen%20%E2%80%93%20LioTil%20Document%20Automation">Request a Demo</a>
+</div>
+</div>
+<div class="eink-card-meta">
+<div class="eink-card-meta-title" data-text="automationMeta">Local document generation</div>
+<div class="eink-device-list"><span class="eink-device">Excel / CSV</span><span class="eink-device" data-text="wordTemplates">Word templates</span><span class="eink-device" data-text="wordPdf">Word &amp; PDF</span></div>
+<p class="eink-card-description-en" data-text="automationNote">See the complete workflow in a personal demo.</p>
+</div>
+</div>
+</article>
+<article class="featured-project-card eink-collection-card gcc-compliance-card">
+<div class="eink-card-layout">
+<div class="eink-card-copy">
+<div class="eink-card-eyebrow" data-text="productPreview">New · Product Preview</div>
+<div class="project-name" dir="ltr"><h2>GCC Supplier Compliance Desk</h2></div>
+<p class="eink-card-description" data-text="gccTitle">One supplier. Multiple customers. Different requirements.</p>
+<p class="eink-card-description-en" data-text="gccText">Organize supplier documents and identify missing customer requirements.</p>
+<div class="eink-card-actions">
+<a class="eink-card-link eink-card-link-primary" data-de="gcc-supplier-compliance-de.html" data-en="gcc-supplier-compliance.html" data-text="details" href="gcc-supplier-compliance.html" hreflang="en">Details</a>
+<a class="eink-card-link" data-en="gcc-supplier-sample-report.html" data-text="sample" href="gcc-supplier-sample-report.html" hreflang="en">View sample report</a>
+<a class="eink-card-link" data-de="gcc-supplier-demo-de.html" data-en="gcc-supplier-demo.html" data-text="interactive" href="gcc-supplier-demo.html" hreflang="en">Try interactive demo</a>
+</div>
+</div>
+<div class="eink-card-meta">
+<div class="eink-card-meta-title" data-text="gccMeta">Supplier document review</div>
+<div class="eink-device-list"><span class="eink-device" data-text="pdf">PDF documents</span><span class="eink-device" data-text="readiness">Readiness Score</span><span class="eink-device" data-text="executive">Executive Report</span></div>
+<p class="eink-card-description-en" data-text="gccNote">Software preview for Saudi suppliers, currently with one buyer scenario.</p>
+</div>
+</div>
+</article>
+<article class="featured-project-card eink-collection-card manufacturing-research-card">
+<div class="eink-card-layout">
+<div class="eink-card-copy">
+<div class="eink-card-eyebrow" data-text="researchBadge">New · Research Project</div>
+<div class="project-name" dir="ltr"><h2>Manufacturing Workflow Research</h2></div>
+<p class="eink-card-description" data-text="researchTitle">Exploring practical software for manufacturing businesses.</p>
+<p class="eink-card-description-en" data-text="researchText">We welcome design partners from small and midsize manufacturers worldwide. Initial outreach focuses on the US. Tell us by email about your administrative work.</p>
+<div class="eink-card-actions"><a class="eink-card-link eink-card-link-primary" data-de="manufacturing-research-de.html" data-en="manufacturing-research.html" data-text="details" href="manufacturing-research.html" hreflang="en">Details</a></div>
+</div>
+<div class="eink-card-meta">
+<div class="eink-card-meta-title" data-text="researchMeta">Research with manufacturing businesses</div>
+<div class="eink-device-list"><span class="eink-device" data-text="researchPhase">Research phase</span><span class="eink-device" data-text="researchPartners">Design partners welcome</span></div>
+<p class="eink-card-description-en" data-text="researchTopics">RFQs · Technical drawings · Quotes and orders · Quality documentation</p>
+</div>
+</div>
+</article>
+<article class="featured-project-card eink-collection-card">
+<div class="eink-card-layout">
+<div class="eink-card-copy">
+<div class="eink-card-eyebrow" data-text="einkBadge">New · Digital Product</div>
+<div class="project-name" dir="ltr"><h2>LioTil E-Ink Collection</h2></div>
+<p class="eink-card-description" data-text="einkText">Linked PDF notebooks for projects, planning, and structured notes.</p>
 
-    
-    
-    
-    
-    <section class="featured-project">
+<div class="eink-card-actions">
+<a class="eink-card-link" data-de="e-ink-collection.html" data-en="e-ink-collection-en.html" data-text="details" href="e-ink-collection-en.html" hreflang="en">Details</a>
+<a class="eink-card-link eink-card-link-primary" data-text="buy" href="https://liotil.gumroad.com/l/multi-project-book" rel="noopener noreferrer" target="_blank">Buy on Gumroad</a>
+</div>
+</div>
+<div class="eink-card-meta">
+<div class="eink-card-meta-title" data-text="einkMeta">Designed for PDF-compatible devices</div>
+<div class="eink-device-list">
+<span class="eink-device">reMarkable Paper Pro</span>
+<span class="eink-device">reMarkable 2</span>
+<span class="eink-device">Kindle Scribe</span>
+<span class="eink-device">BOOX</span>
+<span class="eink-device">Supernote</span>
+<span class="eink-device">Kobo</span>
+<span class="eink-device">iPad</span>
+<span class="eink-device">Android</span>
+<span class="eink-device">Windows</span>
+</div>
+<div class="eink-card-benefits">
+<span class="eink-card-benefit" data-text="download">Instant Download</span>
+<span class="eink-card-benefit" data-text="updates">Free Updates</span>
+</div>
+</div>
+</div>
+</article>
+<article class="featured-project-card eink-collection-card document-desk-card">
+<div class="eink-card-layout">
+<div class="eink-card-copy">
+<div class="eink-card-eyebrow" data-text="agentBadge">AI Development · Challenge Submission</div>
+<div class="project-name" dir="ltr"><h2>Document Desk Agent</h2></div>
+<p class="eink-card-description" data-text="agentText">This AI project analyzes PDFs, identifies tasks and deadlines, and suggests how to organize documents. Users approve each action.</p>
 
-      <article class="featured-project-card eink-collection-card gcc-compliance-card" lang="en">
-        <div class="eink-card-layout">
-          <div class="eink-card-copy">
-            <div class="eink-card-eyebrow">New · Product Preview</div>
-            <h2>GCC Supplier Compliance Desk</h2>
-            <p class="eink-card-description">One Supplier. Multiple Customers. Different Requirements.</p>
-            <p class="eink-card-description-en">Keep your supplier documents organized, identify missing requirements and know what to do next.</p>
-            <div class="eink-card-actions">
-              <a class="eink-card-link eink-card-link-primary" href="gcc-supplier-compliance.html">Learn More →</a>
-              <a class="eink-card-link" href="gcc-supplier-sample-report.html">View sample report</a>
-              <a class="eink-card-link" href="gcc-supplier-demo.html">Try interactive demo</a>
-            </div>
-          </div>
-          <div class="eink-card-meta">
-            <div class="eink-card-meta-title">Supplier document review</div>
-            <div class="eink-device-list"><span class="eink-device">PDF documents</span><span class="eink-device">Readiness Score</span><span class="eink-device">Executive Report</span></div>
-            <p class="eink-card-description-en">Independent software preview for Saudi suppliers. The current prototype uses one buyer scenario.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="featured-project-card eink-collection-card manufacturing-research-card" lang="en">
-        <div class="eink-card-layout">
-          <div class="eink-card-copy">
-            <div class="eink-card-eyebrow">New · Research Project</div>
-            <h2>Manufacturing Workflow Research</h2>
-            <p class="eink-card-description">Exploring practical software solutions for manufacturing businesses.</p>
-            <p class="eink-card-description-en">We're looking for design partners among small and medium-sized manufacturing businesses worldwide. Our initial outreach focuses on the United States. Share your everyday administrative challenges by email before we build software.</p>
-            <div class="eink-card-actions"><a class="eink-card-link eink-card-link-primary" href="manufacturing-research.html">Learn More →</a></div>
-          </div>
-          <div class="eink-card-meta">
-            <div class="eink-card-meta-title">Research with manufacturing businesses</div>
-            <div class="eink-device-list"><span class="eink-device">Research phase</span><span class="eink-device">Design partners welcome</span></div>
-            <p class="eink-card-description-en">RFQs · Technical drawings · Quotes &amp; orders · Quality documentation</p>
-          </div>
-        </div>
-      </article>
-
-
-      <article
-        class="featured-project-card eink-collection-card"
-        role="link"
-        tabindex="0"
-        aria-label="LioTil E-Ink Collection – Details"
-        onclick="location.href='e-ink-collection.html'"
-        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='e-ink-collection.html';}"
-      >
-        <div class="eink-card-layout">
-          <div class="eink-card-copy">
-            <div class="eink-card-eyebrow">New · Digital Product</div>
-            <h2>LioTil E-Ink Collection</h2>
-
-            <p class="eink-card-description">
-              Professionell verlinkte PDF-Notizbücher für Projekte, Planung und strukturierte Notizen.
-            </p>
-
-            <p class="eink-card-description-en">
-              Professional linked PDF notebooks for focused digital note-taking.
-            </p>
-
-            <div class="eink-card-actions">
-              <a
-                class="eink-card-link"
-                href="e-ink-collection.html"
-                onclick="event.stopPropagation()"
-              >Details</a>
-
-              <a
-                class="eink-card-link eink-card-link-primary"
-                href="https://liotil.gumroad.com/l/multi-project-book"
-                target="_blank"
-                rel="noopener noreferrer"
-                onclick="event.stopPropagation()"
-              >Buy on Gumroad</a>
-            </div>
-          </div>
-
-          <div class="eink-card-meta">
-            <div class="eink-card-meta-title">
-              Designed for PDF-compatible devices
-            </div>
-
-            <div class="eink-device-list">
-              <span class="eink-device">reMarkable Paper Pro</span>
-              <span class="eink-device">reMarkable 2</span>
-              <span class="eink-device">Kindle Scribe</span>
-              <span class="eink-device">BOOX</span>
-              <span class="eink-device">Supernote</span>
-              <span class="eink-device">Kobo</span>
-              <span class="eink-device">iPad</span>
-              <span class="eink-device">Android</span>
-              <span class="eink-device">Windows</span>
-            </div>
-
-            <div class="eink-card-benefits">
-              <span class="eink-card-benefit">Instant Download</span>
-              <span class="eink-card-benefit">Free Updates</span>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="featured-project-card eink-collection-card document-desk-card">
-        <div class="eink-card-layout">
-          <div class="eink-card-copy">
-            <div class="eink-card-eyebrow" lang="en">AI Development · Challenge Submission</div>
-            <h2>Document Desk Agent</h2>
-            <p class="eink-card-description" lang="en">An AI-assisted document workflow project that analyzes PDFs, identifies tasks and deadlines, and suggests document organization steps while keeping users in control of every action.</p>
-            <p class="eink-card-description-en" lang="de">Ein KI-gestütztes Projekt zur Dokumentenverarbeitung, das PDF-Dateien analysiert, Aufgaben und Fristen erkennt und Vorschläge zur Dokumentenorganisation erstellt. Alle Aktionen bleiben unter menschlicher Kontrolle.</p>
-            <div class="eink-card-actions"><a class="eink-card-link eink-card-link-primary" href="document-desk-agent-en.html" lang="en">Explore Project</a><a class="eink-card-link" href="document-desk-agent.html" lang="de">Projekt entdecken</a></div>
-          </div>
-          <div class="eink-card-meta">
-            <div class="eink-card-meta-title">Human-in-the-loop</div>
-            <div class="eink-device-list"><span class="eink-device">WebMCP</span><span class="eink-device">Document workflows</span><span class="eink-device">Human approval</span></div>
-            <p class="eink-card-description-en">Independent development · Experimental project<br>OpenAI WebMCP Challenge 2026</p>
-          </div>
-        </div>
-      </article>
-
-      <div class="featured-project-card">
-        <h2>GX10 Market Scanner</h2>
-        <p>
-          Markt- und News-Scanner für relevante Entwicklungen und Trigger.
-        </p>
-        <div class="lang-divider"></div>
-        <p class="card-subtext">
-          Market and news scanner for relevant developments and triggers.
-        </p>
-        <button class="featured-project-btn" type="button" onclick="location.href='gx10-market-scanner.html'">Details</button>
-        <div class="card-version"><a href="version.html" class="card-version-link">v0.023</a></div>
-      </div>
-
-      <div class="featured-project-card">
-        <h2>reMarkable Desk</h2>
-        <p>
-          Strukturierter Workspace für reMarkable-Inhalte und Workflows.
-        </p>
-        <div class="lang-divider"></div>
-        <p class="card-subtext">
-          Structured workspace for reMarkable content and workflows.
-        </p>
-        <button class="featured-project-btn" type="button" onclick="location.href='remarkable-desk/index.html'">Details</button>
-        <div class="card-version"><a href="version.html" class="card-version-link">v0.025</a></div>
-      </div>
-
-      <div class="featured-project-card">
-        <h2>Büroassistent</h2>
-        <p>
-          KI-gestützter Arbeitsbereich für Angebote, Protokolle und Berichte.
-        </p>
-        <div class="lang-divider"></div>
-        <p class="card-subtext">
-          AI-supported workspace for quotes, meeting minutes and reports.
-        </p>
-        <button class="featured-project-btn" type="button" onclick="location.href='bueroassistent.html'">Details</button>
-        <div class="card-version"><a href="version.html" class="card-version-link">v0.002</a></div>
-      </div>
-    </section>
+<div class="eink-card-actions"><a class="eink-card-link eink-card-link-primary" data-de="document-desk-agent.html" data-en="document-desk-agent-en.html" data-text="details" href="document-desk-agent-en.html" hreflang="en">Details</a></div>
+</div>
+<div class="eink-card-meta">
+<div class="eink-card-meta-title" data-text="agentMeta">Human control</div>
+<div class="eink-device-list"><span class="eink-device">WebMCP</span><span class="eink-device" data-text="workflows">Document workflows</span><span class="eink-device" data-text="approval">Human approval</span></div>
+<p class="eink-card-description-en"><span data-text="agentNote">Independent development · Experimental project</span><br/>OpenAI WebMCP Challenge 2026</p>
+</div>
+</div>
+</article>
+<div class="featured-project-card">
+<h2>GX10 Market Scanner</h2>
+<p data-text="marketText">Market and news scanner for relevant developments and triggers.</p>
 
 
+<a class="featured-project-btn" data-en="gx10-market-scanner.html" data-text="details" href="gx10-market-scanner.html" hreflang="en">Details</a>
+<div class="card-version"><a class="card-version-link" data-en="version.html" href="version.html" hreflang="en">v0.023</a></div>
+</div>
+<div class="featured-project-card">
+<h2>reMarkable Desk</h2>
+<p data-text="remarkableText">Structured workspace for reMarkable content and workflows.</p>
 
 
-    <div class="footer-note">
-      <div class="footer-links"><a href="index.html">© 2026 LioTil</a> · <a href="imprint.html">Imprint</a> · <a href="privacy.html">Privacy</a> · <a href="guides.html">Guides</a> · <a href="contact.html">Contact</a> · <a href="version.html" class="footer-version-link">v0.029</a></div>
-    </div>
-  </div>
-</body>
+<a class="featured-project-btn" data-de="remarkable-desk/index.html" data-text="details" href="remarkable-desk/index.html" hreflang="de">Details</a>
+<div class="card-version"><a class="card-version-link" data-en="version.html" href="version.html" hreflang="en">v0.025</a></div>
+</div>
+<div class="featured-project-card">
+<h2 data-text="officeName">Office Assistant</h2>
+<p data-text="officeText">AI-supported workspace for quotes, meeting minutes, and reports.</p>
+
+
+<a class="featured-project-btn" data-en="bueroassistent.html" data-text="details" href="bueroassistent.html" hreflang="en">Details</a>
+<div class="card-version"><a class="card-version-link" data-en="version.html" href="version.html" hreflang="en">v0.002</a></div>
+</div>
+</section>
+<div class="footer-note">
+<div class="footer-links"><a href="index.html">© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.029</a></div>
+</div>
+</div>
+<script defer="" src="assets/home-languages.js"></script></body>
 
 </html>
