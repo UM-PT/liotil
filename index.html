@@ -52,7 +52,7 @@ body{
   position:relative;
   font-size:20px;
   color:#555;
-  margin-top:-2cm;
+  margin-top:calc(-2cm - var(--logo-gap-reduction, 0px));
 }
 
 .tagline::before{
@@ -60,11 +60,18 @@ body{
   position:absolute;
   left:50%;
   transform:translateX(-50%);
-  top:-36px;
+  top:var(--divider-top, -36px);
   width:72px;
   height:1px;
   background:#cfcfcf;
   border-radius:1px;
+}
+
+.tagline-baseline{
+  display:inline-block;
+  width:0;
+  height:0;
+  vertical-align:baseline;
 }
 
 .footer-note{
@@ -93,7 +100,7 @@ body{
 
 .featured-project{
   position:fixed;
-  top:350px;
+  top:calc(350px - var(--logo-gap-reduction, 0px));
   bottom:70px;
   left:50%;
   transform:translateX(-50%);
@@ -361,11 +368,11 @@ body{
 
   .tagline{
     font-size:16px;
-    margin-top:-0.8cm;
+    margin-top:calc(-0.8cm - var(--logo-gap-reduction, 0px));
   }
 
   .tagline::before{
-    top:-22px;
+    top:var(--divider-top, -22px);
     width:56px;
   }
 
@@ -746,7 +753,7 @@ body{
 <div class="page">
 <label class="site-language"><span data-text="language">Language</span><select id="site-language"><option lang="en" value="en">English</option><option lang="de" value="de">Deutsch</option><option lang="nl" value="nl">Nederlands</option><option lang="fr" value="fr">Français</option><option lang="ja" value="ja">日本語</option><option lang="ar" value="ar">العربية</option><option lang="es" value="es">Español</option><option lang="ko" value="ko">한국어</option><option lang="zh-TW" value="zh-TW">繁體中文</option></select></label><div class="hero">
 <img alt="LioTil Logo" class="logo" src="logo3.png"/>
-<div class="tagline"><span data-text="tagline">Innovation · AI · Technology</span><br/><span data-text="official">Official Website</span></div>
+<div class="tagline"><span data-text="tagline">Innovation · AI · Technology</span><span class="tagline-baseline" aria-hidden="true"></span><br/><span data-text="official">Official Website</span></div>
 </div>
 <section class="featured-project">
 <article class="featured-project-card eink-collection-card datafreedom-card">
@@ -903,10 +910,45 @@ body{
 </div>
 </section>
 <div class="footer-note">
-<div class="footer-links"><a href="index.html" data-keep-language>© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.031</a></div>
+<div class="footer-links"><a href="index.html" data-keep-language>© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.032</a></div>
 </div>
 </div>
 <script defer src="assets/home-locales.js?v=6"></script>
-<script defer="" src="assets/home-languages.js?v=6"></script></body>
+<script defer="" src="assets/home-languages.js?v=6"></script>
+<script>
+{
+  const logo = document.querySelector(".hero > .logo");
+  const page = logo.closest(".page");
+  const tagline = document.querySelector(".tagline");
+  const title = tagline.querySelector('[data-text="tagline"]');
+  const baseline = tagline.querySelector(".tagline-baseline");
+  const canvas = document.createElement("canvas").getContext("2d");
+
+  function positionDivider() {
+    const image = logo.getBoundingClientRect();
+    if (!image.height || !canvas) return;
+
+    const font = getComputedStyle(title);
+    canvas.font = font.fontWeight + " " + font.fontSize + " " + font.fontFamily;
+    canvas.direction = font.direction;
+    const ascent = canvas.measureText(title.textContent).actualBoundingBoxAscent;
+    const textTop = baseline.getBoundingClientRect().top - ascent;
+    // The visible artwork in logo3.png ends at row 617 of the 1024 px image.
+    const logoBottom = image.top + image.height * 617 / 1024;
+    const previousReduction = parseFloat(page.style.getPropertyValue("--logo-gap-reduction")) || 0;
+    const originalGap = textTop + previousReduction - logoBottom;
+    const reduction = originalGap * 0.35;
+    const dividerTop = textTop - tagline.getBoundingClientRect().top - (originalGap - reduction) / 2 - 0.5;
+    page.style.setProperty("--logo-gap-reduction", reduction + "px");
+    tagline.style.setProperty("--divider-top", dividerTop + "px");
+  }
+
+  const resize = new ResizeObserver(positionDivider);
+  resize.observe(logo);
+  resize.observe(tagline);
+  document.addEventListener("liotil-language-change", positionDivider);
+}
+</script>
+</body>
 
 </html>
