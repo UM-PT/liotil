@@ -1,0 +1,29 @@
+.datafreedom { color: #17283a; background: #fbfcfe; }
+.datafreedom .top { border-block-end-color: #d7e3ed; }
+.datafreedom select { border-color: #c9d8e6; }
+.datafreedom .intro { background: #edf3f9; border-color: #ccdce9; border-block-start-color: #142b3e; }
+.datafreedom .intro > p:first-child { color: #23475f; }
+.datafreedom h1 { color: #142b3e; }
+.datafreedom .primary { background: #23475f; }
+.datafreedom .primary:hover { background: #142b3e; }
+.datafreedom .caption, .datafreedom .product-footer { color: #465e73; }
+.datafreedom .workflow li { border-color: #d7e3ed; }
+.datafreedom .workflow li::marker { color: #23475f; }
+.datafreedom .product-footer { border-block-start-color: #ccdce9; }
+.datafreedom .product-footer a, .datafreedom-source { color: #23475f; }
+.datafreedom-actions { display: flex; flex-wrap: wrap; column-gap: .65rem; }
+.datafreedom .primary:is(button) { font: inherit; font-weight: 650; border: 0; cursor: pointer; }
+.demo-toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-block: .9rem; }
+.demo-toolbar label { display: grid; gap: .3rem; flex: 1 1 16rem; }
+.demo-toolbar input { width: 100%; min-width: 0; font: inherit; color: inherit; padding: .5rem .65rem; border: 1px solid #9db4c8; border-radius: .35rem; }
+.demo-toolbar button, .demo-events button { margin: 0; }
+.demo-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: .85rem; }
+.demo-pane { padding: .9rem; border: 1px solid #d7e3ed; border-radius: .5rem; background: #fff; }
+.demo-records, .demo-events { display: grid; gap: .45rem; margin: .5rem 0 0; }
+.demo-records button { width: 100%; font: inherit; color: #23475f; background: #f7fafd; border: 1px solid #acc1d3; border-radius: .35rem; padding: .45rem .65rem; text-align: start; cursor: pointer; }
+.demo-records button[aria-pressed="true"] { color: #fff; background: #23475f; border-color: #23475f; }
+.demo-events { padding: 0; list-style: none; }
+.demo-events li { padding: .55rem .65rem; border-inline-start: 2px solid #7d9bb4; background: #f1f5fa; }
+.demo-events li button { margin-block-start: .4rem; }
+.datafreedom :is(a, button, input, select):focus-visible { outline: 2px solid #23475f; outline-offset: 3px; }
+@media (max-width: 700px) { .demo-columns { grid-template-columns: 1fr; } }

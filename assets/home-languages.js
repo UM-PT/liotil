@@ -1,10 +1,22 @@
-async function initHomeLanguages() {
-  const response = await fetch("assets/home-locales.json");
-  if (!response.ok) throw new Error("Homepage translations could not be loaded.");
-  const locales = await response.json();
+function initHomeLanguages() {
+  const locales = liotilHomeLocales;
   const picker = document.querySelector("#site-language");
+  const languageLinks = document.querySelectorAll("[data-keep-language]");
+
+  function withLanguage(url, code) {
+    if (url.protocol === "file:") {
+      url.hash = new URLSearchParams({ lang: code });
+    } else {
+      url.searchParams.set("lang", code);
+    }
+    return url.href;
+  }
 
   function preferredLanguage() {
+    const parameters = location.protocol === "file:" ? location.hash.slice(1) : location.search;
+    const requested = new URLSearchParams(parameters).get("lang");
+    if (Object.hasOwn(locales, requested)) return requested;
+
     let saved;
     try {
       saved = localStorage.getItem("liotil-home-language");
@@ -34,10 +46,12 @@ async function initHomeLanguages() {
       preview.title = strings.workspaceLook;
     }
     const demo = document.querySelector("[data-text=demo]");
-    const languageName = picker.selectedOptions[0].textContent;
-    const subject = encodeURIComponent(strings.demo + " – LioTil Document Automation");
-    demo.href = "mailto:info@liotil.com?subject=" + subject
-      + "&body=" + encodeURIComponent(strings.language + ": " + languageName + "\n\n");
+    if (demo) {
+      const languageName = picker.selectedOptions[0].textContent;
+      const subject = encodeURIComponent(strings.demo + " – LioTil Document Automation");
+      demo.href = "mailto:info@liotil.com?subject=" + subject
+        + "&body=" + encodeURIComponent(strings.language + ": " + languageName + "\n\n");
+    }
 
     for (const element of document.querySelectorAll("[data-text], [data-en], [data-de]")) {
       let label = strings[element.dataset.text] ?? element.dataset.originalLabel ?? element.textContent.trim();
@@ -54,12 +68,16 @@ async function initHomeLanguages() {
       element.textContent = label;
     }
 
+    for (const link of languageLinks) {
+      link.href = withLanguage(new URL(link.href), code);
+    }
+
     document.title = document.querySelector("main h1")?.textContent
       ?? ("LioTil – " + strings.tagline + " | " + strings.official);
+    document.dispatchEvent(new CustomEvent("liotil-language-change", { detail: { code, strings } }));
   }
 
   renderLanguage(preferredLanguage());
-  picker.closest("label").hidden = false;
   picker.addEventListener("change", () => {
     renderLanguage(picker.value);
     try {
@@ -67,7 +85,10 @@ async function initHomeLanguages() {
     } catch {
       // Keep the selected language for the current page.
     }
+    if (location.protocol === "file:" || new URLSearchParams(location.search).has("lang")) {
+      history.replaceState(history.state, "", withLanguage(new URL(location.href), picker.value));
+    }
   });
 }
 
-initHomeLanguages().catch(console.error);
+initHomeLanguages();

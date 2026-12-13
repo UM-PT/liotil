@@ -677,25 +677,49 @@ body{
 .gcc-compliance-card .eink-card-link-primary:hover{background:#0d433a;border-color:#0d433a;}
 
 /* LioTil Document Automation */
-.automation-card{
+.automation-card,
+.datafreedom-card{
   min-height:max-content;
   cursor:default;
   margin-bottom:14px;
+}
+.automation-card{
   background:linear-gradient(135deg,#fbf8fc,#f4eaf3);
   border-color:#decbdf;
 }
 .automation-card::before{background:linear-gradient(90deg,#713768,#b280a5);}
 .automation-card:hover{border-color:#cab0cd;box-shadow:0 12px 30px #5920531a;}
-.automation-card .eink-card-eyebrow{
-  color:#69365f;background:#f5eaf3;border:1px solid #dbbed5;
+.automation-card .eink-card-eyebrow,
+.datafreedom-card .eink-card-eyebrow{
   border-radius:999px;padding:5px 9px;margin-bottom:10px;
 }
+.automation-card .eink-card-eyebrow{color:#69365f;background:#f5eaf3;border:1px solid #dbbed5;}
 .automation-card h2{color:#512449;}
 .automation-card .eink-card-meta-title{color:#69365f;}
 .automation-card .eink-device{color:#593750;background:#fffbfe;border-color:#e6d3e2;}
 .automation-card .eink-card-link-primary,
 .automation-card .eink-card-link-primary:visited{background:#77396b;border-color:#77396b;color:#fff;}
 .automation-card .eink-card-link-primary:hover{background:#5e2955;border-color:#5e2955;}
+
+/* LioTil DataFreedom uses the same card layout with a navy palette. */
+.datafreedom-card{background:linear-gradient(135deg,#f8fbfd,#e9f0f7);border-color:#c9d8e6;}
+.datafreedom-card::before{background:linear-gradient(90deg,#142b3e,#6b8aa7);}
+.datafreedom-card:hover{border-color:#b1c6d9;box-shadow:0 12px 30px #142b3e1a;}
+.datafreedom-card .eink-card-eyebrow{color:#23475f;background:#e8f0f7;border:1px solid #bfd1e0;}
+.datafreedom-card h2{color:#142b3e;}
+.datafreedom-card .eink-card-meta-title{color:#23475f;}
+.datafreedom-card .eink-device{color:#284b65;background:#fbfdff;border-color:#cfdeea;}
+.datafreedom-card .eink-card-link-primary,
+.datafreedom-card .eink-card-link-primary:visited{background:#23475f;border-color:#23475f;color:#fff;}
+.datafreedom-card .eink-card-link-primary:hover{background:#142b3e;border-color:#142b3e;}
+.datafreedom-card .eink-card-layout{grid-template-areas:"copy meta" "actions actions";row-gap:0;}
+.datafreedom-card .eink-card-copy{grid-area:copy;}
+.datafreedom-card .eink-card-meta{grid-area:meta;}
+.datafreedom-card .eink-card-actions{grid-area:actions;}
+@media(max-width:700px){
+  .datafreedom-card .eink-card-layout{grid-template-areas:"copy" "actions" "meta";}
+  .datafreedom-card .eink-card-meta{margin-top:20px;}
+}
 
 /* Document Desk Agent: isolated project styling. */
 .document-desk-card{min-height:260px;background:linear-gradient(135deg,#fbfefd,#eef7f5);border-color:#cfe2df;}
@@ -720,11 +744,36 @@ body{
 
 <body>
 <div class="page">
-<label class="site-language" hidden=""><span data-text="language">Language</span><select id="site-language"><option lang="en" value="en">English</option><option lang="de" value="de">Deutsch</option><option lang="nl" value="nl">Nederlands</option><option lang="fr" value="fr">Français</option><option lang="ja" value="ja">日本語</option><option lang="ar" value="ar">العربية</option><option lang="es" value="es">Español</option><option lang="ko" value="ko">한국어</option><option lang="zh-TW" value="zh-TW">繁體中文</option></select></label><div class="hero">
+<label class="site-language"><span data-text="language">Language</span><select id="site-language"><option lang="en" value="en">English</option><option lang="de" value="de">Deutsch</option><option lang="nl" value="nl">Nederlands</option><option lang="fr" value="fr">Français</option><option lang="ja" value="ja">日本語</option><option lang="ar" value="ar">العربية</option><option lang="es" value="es">Español</option><option lang="ko" value="ko">한국어</option><option lang="zh-TW" value="zh-TW">繁體中文</option></select></label><div class="hero">
 <img alt="LioTil Logo" class="logo" src="logo3.png"/>
 <div class="tagline"><span data-text="tagline">Innovation · AI · Technology</span><br/><span data-text="official">Official Website</span></div>
 </div>
 <section class="featured-project">
+<article class="featured-project-card eink-collection-card datafreedom-card">
+<div class="eink-card-layout">
+<div class="eink-card-copy">
+<div class="eink-card-eyebrow" data-text="productPreview">New · Product Preview</div>
+<div class="project-name" dir="ltr"><h2>LioTil DataFreedom</h2></div>
+<p class="eink-card-description" lang="en" dir="ltr">Your data. Your control. Forever.</p>
+<p class="eink-card-description-en" data-text="datafreedomText">Archive business data locally and independently. Keep using it after your original software is discontinued or your subscription ends.</p>
+</div>
+<div class="eink-card-meta">
+<div class="eink-card-meta-title"><span data-text="datafreedomProvider">First supported provider</span> · <bdi>Zendesk Sell</bdi></div>
+<div class="eink-device-list">
+<span class="eink-device" data-text="datafreedomLocal">Local data processing</span>
+<span class="eink-device" data-text="datafreedomHistory">Searchable customer history</span>
+<span class="eink-device" data-text="datafreedomDocuments">Document archiving</span>
+<span class="eink-device" data-text="datafreedomIntegrity">Integrity checks</span>
+<span class="eink-device" data-text="datafreedomOffline">Standalone offline archives</span>
+</div>
+</div>
+<div class="eink-card-actions">
+<a class="eink-card-link" data-text="datafreedomDetails" href="datafreedom.html" data-keep-language>View product</a>
+<a class="eink-card-link" data-text="interactive" href="datafreedom-demo.html" data-keep-language>Try interactive demo</a>
+<a class="eink-card-link eink-card-link-primary" data-text="datafreedomPilot" href="mailto:info@liotil.com?subject=LioTil%20DataFreedom%20Pilot">Request pilot access</a>
+</div>
+</div>
+</article>
 <article class="featured-project-card eink-collection-card automation-card">
 <div class="eink-card-layout">
 <div class="eink-card-copy">
@@ -733,7 +782,7 @@ body{
 <p class="eink-card-description" data-text="automationTitle">Create personalized Word and PDF documents from your data.</p>
 <p class="eink-card-description-en" data-text="automationText">Upload an Excel or CSV file and a Word template, map the fields, and download a ZIP package. Processing runs locally.</p>
 <div class="eink-card-actions">
-<a class="eink-card-link" data-text="automationDetails" href="document-automation.html">See how it works</a>
+<a class="eink-card-link" data-text="automationDetails" href="document-automation.html" data-keep-language>See how it works</a>
 <a class="eink-card-link eink-card-link-primary" data-text="demo" href="mailto:info@liotil.com?subject=Demo%20anfragen%20%E2%80%93%20LioTil%20Document%20Automation">Request a Demo</a>
 </div>
 </div>
@@ -854,9 +903,10 @@ body{
 </div>
 </section>
 <div class="footer-note">
-<div class="footer-links"><a href="index.html">© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.029</a></div>
+<div class="footer-links"><a href="index.html" data-keep-language>© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.031</a></div>
 </div>
 </div>
-<script defer="" src="assets/home-languages.js"></script></body>
+<script defer src="assets/home-locales.js?v=6"></script>
+<script defer="" src="assets/home-languages.js?v=6"></script></body>
 
 </html>
