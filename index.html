@@ -750,7 +750,8 @@ body{
 <style>
 .liotil-christmas-offer { border:1px solid #b67a46; border-radius:8px; padding:10px 12px; margin:12px 0; background:#fff8ee; color:#633c24; line-height:1.55; font-size:0.95rem; }
 .liotil-christmas-offer[hidden] { display:none !important; }
-.liotil-christmas-offer [data-christmas-new] { color:#165e39; font-size:1.2em; }
+.liotil-christmas-offer [data-christmas-new] { color:inherit; font-size:1em; }
+.liotil-christmas-offer [data-christmas-total] { color:#165e39; font-size:1.25em; font-weight:700; overflow-wrap:anywhere; }
 .liotil-christmas-offer [data-christmas-old] { color:#6b625a; }
 
 .liotil-custom-editions { border:1px solid #c9d8e6; border-radius:8px; padding:14px; margin:14px 0 0; background:#f6fafc; color:#142b3e; text-align:start; line-height:1.55; overflow-wrap:anywhere; min-width:0; }
@@ -860,7 +861,9 @@ body{
 
 <div class="liotil-christmas-offer" data-liotil-christmas hidden>
   <strong data-christmas-title></strong><br>
-  <span dir="ltr"><s data-christmas-old></s> <strong data-christmas-new></strong></span><br>
+  <span dir="ltr"><s data-christmas-old></s> <strong data-christmas-new></strong></span> <small data-christmas-net-label></small><br>
+  <strong data-christmas-total></strong><br>
+  <small data-christmas-tax-note></small><br>
   <small data-christmas-until></small>
 </div>
 <div class="eink-card-actions">
@@ -937,7 +940,7 @@ body{
 </div>
 </section>
 <div class="footer-note">
-<div class="footer-links"><a href="index.html" data-keep-language>© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.033</a></div>
+<div class="footer-links"><a href="index.html" data-keep-language>© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.034</a></div>
 </div>
 </div>
 <script defer src="assets/home-locales.js?v=6"></script>
@@ -976,7 +979,7 @@ body{
   document.addEventListener("liotil-language-change", positionDivider);
 }
 </script>
-<script defer src="assets/christmas-special-v0033.js"></script>
+<script defer src="assets/christmas-special-v0034.js"></script>
 </body>
 
 </html>
