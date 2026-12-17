@@ -747,6 +747,21 @@ body{
 .featured-project-btn[href] { display: inline-block; text-decoration: none; }
 </style>
 
+<style>
+.liotil-christmas-offer { border:1px solid #b67a46; border-radius:8px; padding:10px 12px; margin:12px 0; background:#fff8ee; color:#633c24; line-height:1.55; font-size:0.95rem; }
+.liotil-christmas-offer[hidden] { display:none !important; }
+.liotil-christmas-offer [data-christmas-new] { color:#165e39; font-size:1.2em; }
+.liotil-christmas-offer [data-christmas-old] { color:#6b625a; }
+
+.liotil-custom-editions { border:1px solid #c9d8e6; border-radius:8px; padding:14px; margin:14px 0 0; background:#f6fafc; color:#142b3e; text-align:start; line-height:1.55; overflow-wrap:anywhere; min-width:0; }
+.liotil-custom-editions .liotil-custom-brand { font-size:.79rem; font-weight:700; letter-spacing:.04em; color:#23475f; text-align:start; }
+.liotil-custom-editions h3[data-custom-title] { font-size:1.06rem; line-height:1.35; margin:6px 0; color:#142b3e; }
+.liotil-custom-editions p[data-custom-description], .liotil-custom-editions p[data-custom-note] { font-size:.9rem; line-height:1.5; margin:7px 0; color:#243c4e; }
+.liotil-custom-editions .liotil-custom-note { font-weight:600; }
+.liotil-custom-editions a.liotil-custom-cta { display:inline-block; max-width:100%; box-sizing:border-box; padding:9px 13px; margin-top:5px; background:#23475f; color:#fff; text-decoration:none; border-radius:6px; font-size:.9rem; font-weight:600; white-space:normal; }
+.liotil-custom-editions a.liotil-custom-cta:hover { background:#142b3e; color:#fff; }
+.liotil-custom-editions a.liotil-custom-cta:focus-visible { outline:2px solid #b67a46; outline-offset:3px; }
+</style>
 </head>
 
 <body>
@@ -843,10 +858,22 @@ body{
 <div class="project-name" dir="ltr"><h2>LioTil E-Ink Collection</h2></div>
 <p class="eink-card-description" data-text="einkText">Linked PDF notebooks for projects, planning, and structured notes.</p>
 
+<div class="liotil-christmas-offer" data-liotil-christmas hidden>
+  <strong data-christmas-title></strong><br>
+  <span dir="ltr"><s data-christmas-old></s> <strong data-christmas-new></strong></span><br>
+  <small data-christmas-until></small>
+</div>
 <div class="eink-card-actions">
 <a class="eink-card-link" data-de="e-ink-collection.html" data-en="e-ink-collection-en.html" data-text="details" href="e-ink-collection-en.html" hreflang="en">Details</a>
 <a class="eink-card-link eink-card-link-primary" data-text="buy" href="https://liotil.gumroad.com/l/multi-project-book" rel="noopener noreferrer" target="_blank">Buy on Gumroad</a>
 </div>
+<section class="liotil-custom-editions" data-liotil-custom aria-label="LioTil Custom Editions">
+  <div class="liotil-custom-brand" dir="ltr">LioTil Custom Editions</div>
+  <h3 data-custom-title>Your digital notebook, tailored to you.</h3>
+  <p data-custom-description>Custom linked PDF notebooks, planners and professional workbooks: your page layouts, navigation and workflows, designed for your E-Ink device or PDF app.</p>
+  <p class="liotil-custom-note" data-custom-note>Individual quote on request · no obligation</p>
+  <a class="liotil-custom-cta" data-custom-link href="mailto:info@liotil.com?subject=LioTil%20Custom%20Editions%20%E2%80%93%20Custom%20notebook%20inquiry">Request a custom notebook</a>
+</section>
 </div>
 <div class="eink-card-meta">
 <div class="eink-card-meta-title" data-text="einkMeta">Designed for PDF-compatible devices</div>
@@ -910,7 +937,7 @@ body{
 </div>
 </section>
 <div class="footer-note">
-<div class="footer-links"><a href="index.html" data-keep-language>© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.032</a></div>
+<div class="footer-links"><a href="index.html" data-keep-language>© 2026 LioTil</a> · <a data-en="imprint.html" data-text="imprint" href="imprint.html" hreflang="en">Imprint</a> · <a data-en="privacy.html" data-text="privacy" href="privacy.html" hreflang="en">Privacy</a> · <a data-de="guides.html" data-text="guides" href="guides.html" hreflang="de">Guides</a> · <a data-en="contact.html" data-text="contact" href="contact.html" hreflang="en">Contact</a> · <a class="footer-version-link" data-en="version.html" href="version.html" hreflang="en">v0.033</a></div>
 </div>
 </div>
 <script defer src="assets/home-locales.js?v=6"></script>
@@ -949,6 +976,7 @@ body{
   document.addEventListener("liotil-language-change", positionDivider);
 }
 </script>
+<script defer src="assets/christmas-special-v0033.js"></script>
 </body>
 
 </html>

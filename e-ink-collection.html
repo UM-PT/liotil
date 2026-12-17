@@ -797,6 +797,21 @@
     }
 
   </style>
+<style>
+.liotil-christmas-offer { border:1px solid #b67a46; border-radius:8px; padding:10px 12px; margin:12px 0; background:#fff8ee; color:#633c24; line-height:1.55; font-size:0.95rem; }
+.liotil-christmas-offer[hidden] { display:none !important; }
+.liotil-christmas-offer [data-christmas-new] { color:#165e39; font-size:1.2em; }
+.liotil-christmas-offer [data-christmas-old] { color:#6b625a; }
+
+.liotil-custom-editions { border:1px solid #c9d8e6; border-radius:8px; padding:14px; margin:14px 0 0; background:#f6fafc; color:#142b3e; text-align:start; line-height:1.55; overflow-wrap:anywhere; min-width:0; }
+.liotil-custom-editions .liotil-custom-brand { font-size:.79rem; font-weight:700; letter-spacing:.04em; color:#23475f; text-align:start; }
+.liotil-custom-editions h3[data-custom-title] { font-size:1.06rem; line-height:1.35; margin:6px 0; color:#142b3e; }
+.liotil-custom-editions p[data-custom-description], .liotil-custom-editions p[data-custom-note] { font-size:.9rem; line-height:1.5; margin:7px 0; color:#243c4e; }
+.liotil-custom-editions .liotil-custom-note { font-weight:600; }
+.liotil-custom-editions a.liotil-custom-cta { display:inline-block; max-width:100%; box-sizing:border-box; padding:9px 13px; margin-top:5px; background:#23475f; color:#fff; text-decoration:none; border-radius:6px; font-size:.9rem; font-weight:600; white-space:normal; }
+.liotil-custom-editions a.liotil-custom-cta:hover { background:#142b3e; color:#fff; }
+.liotil-custom-editions a.liotil-custom-cta:focus-visible { outline:2px solid #b67a46; outline-offset:3px; }
+</style>
 </head>
 
 <body>
@@ -846,6 +861,11 @@
             Die Collection ist für konzentriertes digitales Arbeiten auf gängigen PDF-kompatiblen Geräten und in geeigneten Anwendungen konzipiert.
           </p>
 
+<div class="liotil-christmas-offer" data-liotil-christmas hidden>
+  <strong data-christmas-title></strong><br>
+  <span dir="ltr"><s data-christmas-old></s> <strong data-christmas-new></strong></span><br>
+  <small data-christmas-until></small>
+</div>
           <div class="product-actions">
             <a
               class="product-button product-button-primary"
@@ -942,6 +962,11 @@
               Das Paket enthält die englische und die deutsche Dark Edition und steht nach dem Kauf direkt als digitaler Download bereit.
             </p>
 
+<div class="liotil-christmas-offer" data-liotil-christmas hidden>
+  <strong data-christmas-title></strong><br>
+  <span dir="ltr"><s data-christmas-old></s> <strong data-christmas-new></strong></span><br>
+  <small data-christmas-until></small>
+</div>
             <div class="available-product-actions">
               <a
                 class="available-product-button"
@@ -952,6 +977,13 @@
                 Produkt auf Gumroad ansehen
               </a>
             </div>
+<section class="liotil-custom-editions" data-liotil-custom aria-label="LioTil Custom Editions">
+  <div class="liotil-custom-brand" dir="ltr">LioTil Custom Editions</div>
+  <h3 data-custom-title>Dein digitales Notizbuch. Nach Deinen Vorstellungen.</h3>
+  <p data-custom-description>Individuelle verlinkte PDF-Notizbücher, Planer und berufliche Arbeitsbücher: Deine Seitenvorlagen, Navigation und Arbeitsabläufe, abgestimmt auf Dein E-Ink-Gerät oder Deine PDF-App.</p>
+  <p class="liotil-custom-note" data-custom-note>Individuelles Angebot auf Anfrage · unverbindlich</p>
+  <a class="liotil-custom-cta" data-custom-link href="mailto:info@liotil.com?subject=LioTil%20Custom%20Editions%20%E2%80%93%20Anfrage%20individuelles%20Notizbuch">Unverbindlich anfragen</a>
+</section>
           </div>
 
           <aside class="available-product-panel">
@@ -1142,6 +1174,7 @@
     </footer>
 
   </div>
+<script defer src="assets/christmas-special-v0033.js"></script>
 </body>
 
 </html>
